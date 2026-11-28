@@ -102,16 +102,16 @@ Download the CESNET dataset and place it inside the `data/` directory.
 
 
 
-## Author
+<!-- ## Author
 
 Priyanshu Kumari  
 B.Tech, Computer Science and Engineering  
-National Institute of Technology Mizoram
+National Institute of Technology Mizoram -->
 
 
-# Supervisor
+<!-- # Supervisor
 
 **Lalhruaizela Chhangte**
 
 Department of Computer Science and Engineering
-National Institute of Technology Mizoram
+National Institute of Technology Mizoram -->
