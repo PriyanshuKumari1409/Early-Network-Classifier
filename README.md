@@ -9,7 +9,7 @@ This project implements an early network traffic classification framework using 
 
 The following diagram illustrates the overall workflow of the proposed early network traffic classification framework.
 
-![System Architecture](plots/architecture_diagram.jpeg)
+![System Architecture](plots/Architecture_Diagram.jpeg)
 
 ---
 
