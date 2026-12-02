@@ -1,9 +1,14 @@
-# Early Network Traffic Classification with Delayed Budgeted Labels
+# Early Network Classifier
+### Machine Learning Framework for Early Network Traffic Classification with Delayed Budgeted Labels
 
 
 ## Project Overview
+<!-- 
+This project implements an early network traffic classification framework using machine learning. It classifies network traffic before the complete flow is observed and requests delayed labels only for low-confidence predictions, reducing labeling cost. The implementation uses the CESNET dataset and is based on the research paper **"Early Traffic Classification with Delayed Budgeted Labels."** -->
 
-This project implements an early network traffic classification framework using machine learning. It classifies network traffic before the complete flow is observed and requests delayed labels only for low-confidence predictions, reducing labeling cost. The implementation uses the CESNET dataset and is based on the research paper **"Early Traffic Classification with Delayed Budgeted Labels."**
+Early network traffic classification enables network flows to be identified before the complete flow is observed, allowing faster security analysis and traffic management. This project implements a machine learning framework using Decision Tree, Extra Trees, and Random Forest models on the CESNET TLS Year22 dataset.
+
+To reduce labeling cost, the framework requests delayed labels only for low-confidence predictions and evaluates deployment performance using Chronological Replay.
 
 ## System Architecture
 
@@ -39,16 +44,29 @@ The delayed-label framework demonstrates approximately **86% overall accuracy** 
 
 ---
 
-## Project Files
+## Repository Structure
 
-1. Data_Preprocessing.ipynb
+<!-- 1. Data_Preprocessing.ipynb
 2. Model_Training.ipynb
 3. Model_Comparison.ipynb
 4. Results_Analysis.ipynb
 5. Online_Early_Classification.ipynb
 6. Chronological_Replay.ipynb
-7. Early_Classification_Agent.ipynb
+7. Early_Classification_Agent.ipynb -->
 
+```text
+Early-Network-Classifier/
+│
+├── data/                  # CESNET TLS Year22 dataset (not included)
+├── models/                # Trained machine learning models
+├── notebooks/             # Data preprocessing, model training, evaluation, and Chronological Replay
+├── plots/                 # Architecture diagram and result visualizations
+├── results/               # Model performance and evaluation outputs
+├── src/                   # Reusable Python source code
+├── .gitignore             # Git ignore configuration
+├── requirements.txt       # Project dependencies
+└── README.md              # Project documentation
+```
 ---
 
 ## Requirements
@@ -64,7 +82,7 @@ The delayed-label framework demonstrates approximately **86% overall accuracy** 
 Install dependencies:
 
 ```bash
-pip install pandas numpy matplotlib scikit-learn joblib jupyter
+pip install -r requirements.txt
 ```
 
 Run:
